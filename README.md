@@ -6,6 +6,14 @@ message broker. It is not a Kafka, NATS, or Redpanda replacement.
 Development follows one level at a time; see [PULSE_SPEC.md](PULSE_SPEC.md) for
 the requirements and [DEVLOG.md](DEVLOG.md) for the indexed project journal.
 
+## Lessons
+
+Read the project lessons in small, GitHub-friendly parts:
+
+- [Lesson 0: Repository and build mental model](lessons/lesson-00-project-and-build.md)
+- [Lesson 1: CMake syntax and target flow](lessons/lesson-01-cmake.md)
+- [Lesson 2: C++ files, linking, Linux, and Codespaces](lessons/lesson-02-multi-cpp-linux.md)
+
 ## Build and test
 
 Run from the Codespaces terminal (Linux):

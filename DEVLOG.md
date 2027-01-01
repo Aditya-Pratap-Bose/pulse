@@ -12,6 +12,7 @@ validation. This is a useful summary, not a verbatim chat transcript.
 - [5. Level 0 learning notes](#5-level-0-learning-notes)
 - [6. Next steps](#6-next-steps)
 - [7. Level 0 validation](#7-level-0-validation)
+- [8. Lessons reading library](#8-lessons-reading-library)
 
 ## 1. Goal and scope
 
@@ -150,3 +151,16 @@ Level 0 done when means:
 - `cmake --build build` compiles and links them.
 - CTest runs the registered smoke test and reports success.
 - `main()` returns `0` to indicate success; a non-zero value indicates failure.
+
+## 8. Lessons reading library
+
+To allow the student to stop the Codespace and continue from GitHub, added
+three beginner lessons under `lessons/`:
+
+- `lesson-00-project-and-build.md`: repository layout, build pipeline,
+  executables, CTest, exit codes, and sanitizer overview.
+- `lesson-01-cmake.md`: CMake syntax, variables, targets, subdirectories,
+  configure/build/test phases, and common CMake vocabulary.
+- `lesson-02-multi-cpp-linux.md`: multiple `.cpp` compilation/linking, headers,
+  unresolved-symbol concepts, library targets, POSIX/Linux motivation, and
+  Codespaces persistence.
