@@ -11,6 +11,7 @@ validation. This is a useful summary, not a verbatim chat transcript.
 - [4. Work completed](#4-work-completed)
 - [5. Level 0 learning notes](#5-level-0-learning-notes)
 - [6. Next steps](#6-next-steps)
+- [7. Level 0 validation](#7-level-0-validation)
 
 ## 1. Goal and scope
 
@@ -111,17 +112,41 @@ validated**: CMake build and CTest have not run successfully.
 
 ## 6. Next steps
 
-1. User pushes the current repo to GitHub and opens it in Codespaces.
-2. In the Codespaces terminal, check `g++ --version` and `cmake --version`.
-3. If tools are present, run:
+1. Start Level 1 only after the user confirms Level 0 is understood.
+2. Explain the Level 1 append/read API before implementation.
+3. Let the user write the first Level 1 function bodies before adding a full solution.
 
-   ```bash
-   cmake -S . -B build
-   cmake --build build
-   ctest --test-dir build --output-on-failure
-   ```
+## 7. Level 0 validation
 
-4. Explain any errors and let the user try writing the smoke test body.
-5. Update this journal with the exact commands and pass/fail results.
-6. Do not start Level 1 until Level 0's clean build and test checks pass and the
-   user agrees.
+Validated on 2027-01-01 in the Codespaces Linux environment.
+
+- CMake: 3.28.3
+- C++ compiler: GNU 13.3.0
+- Normal build and test:
+
+  ```bash
+  cmake -S . -B build
+  cmake --build build
+  ctest --test-dir build --output-on-failure
+  ```
+
+  Result: 1 test passed, 0 failed.
+
+- AddressSanitizer and UndefinedBehaviorSanitizer build and test:
+
+  ```bash
+  cmake -S . -B build-asan \
+    -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer" \
+    -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=address,undefined"
+  cmake --build build-asan
+  ctest --test-dir build-asan --output-on-failure
+  ```
+
+  Result: 1 test passed, 0 failed; no sanitizer diagnostics.
+
+Level 0 done when means:
+
+- CMake reads the project and creates the `pulse` and `pulse_smoke_test` targets.
+- `cmake --build build` compiles and links them.
+- CTest runs the registered smoke test and reports success.
+- `main()` returns `0` to indicate success; a non-zero value indicates failure.
