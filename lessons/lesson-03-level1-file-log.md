@@ -62,9 +62,11 @@ fake success return karke failure chhupana nahi.
 
 ## 3. Pehla implementation task
 
-Abhi sirf `append` ka body likho. Hint:
+`src/file_log.cpp` banao aur abhi constructor aur `append` implement karo.
+Constructor ka kaam supplied path ko `path_` mein rakhna hai; file ko truncate
+nahi karna. Hint:
 
-1. `message.size()` ko 1 MiB maximum se compare karo.
+1. `message.size()` ko 1,000,000-byte maximum se compare karo.
 2. File ko binary append mode mein open karo.
 3. Current `next_offset_` ko local variable mein rakho.
 4. Message record write karo (layout Lesson 4 mein).
@@ -74,5 +76,5 @@ Abhi sirf `append` ka body likho. Hint:
 Error check ka important order: write fail hua to offset increment nahi hona
 chahiye, aur caller ko success-shaped return nahi dena.
 
-Abhi `read` ka body mat likho. Pehle append implement/review/build karenge, phir
-read ka separate task.
+Abhi `read` ka body mat likho. Pehle constructor aur append review/build
+karenge, phir read ka separate task.
