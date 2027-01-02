@@ -16,6 +16,7 @@ Read the project lessons in small, GitHub-friendly parts:
 - [Lesson 3: Level 1 file-log API](lessons/lesson-03-level1-file-log.md)
 - [Lesson 4: Binary records and byte order](lessons/lesson-04-level1-binary-records.md)
 - [Lesson 5: Level 1 tests and build integration](lessons/lesson-05-level1-tests-and-build.md)
+- [Lesson 6: C++ file I/O deep dive](lessons/lesson-06-cpp-file-io-deep-dive.md)
 
 ## Build and test
 

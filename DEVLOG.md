@@ -14,6 +14,7 @@ validation. This is a useful summary, not a verbatim chat transcript.
 - [7. Level 0 validation](#7-level-0-validation)
 - [8. Lessons reading library](#8-lessons-reading-library)
 - [9. Level 1 start](#9-level-1-start)
+- [10. Level 1 file I/O study](#10-level-1-file-io-study)
 
 ## 1. Goal and scope
 
@@ -180,3 +181,13 @@ Started on 2027-01-02 after Level 0 build and test passed.
   tests/CMake integration.
 - Next: student implements `append` first; review it before adding `read`, then
   implement and run focused tests with ASan/UBSan.
+
+## 10. Level 1 file I/O study
+
+Added `lessons/lesson-06-cpp-file-io-deep-dive.md` before asking for the first
+implementation. It explains C++ streams, binary/append modes, RAII, raw writes,
+fixed-width integer encoding, `size_t` conversion, stream errors, member
+initialization, compile/link integration, and the append execution order.
+
+No implementation body was added: the student is expected to write the
+constructor and `append`, then receive a line-by-line review before `read`.
