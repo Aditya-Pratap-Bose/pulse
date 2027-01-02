@@ -13,6 +13,9 @@ Read the project lessons in small, GitHub-friendly parts:
 - [Lesson 0: Repository and build mental model](lessons/lesson-00-project-and-build.md)
 - [Lesson 1: CMake syntax and target flow](lessons/lesson-01-cmake.md)
 - [Lesson 2: C++ files, linking, Linux, and Codespaces](lessons/lesson-02-multi-cpp-linux.md)
+- [Lesson 3: Level 1 file-log API](lessons/lesson-03-level1-file-log.md)
+- [Lesson 4: Binary records and byte order](lessons/lesson-04-level1-binary-records.md)
+- [Lesson 5: Level 1 tests and build integration](lessons/lesson-05-level1-tests-and-build.md)
 
 ## Build and test
 

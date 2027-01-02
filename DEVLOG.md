@@ -13,6 +13,7 @@ validation. This is a useful summary, not a verbatim chat transcript.
 - [6. Next steps](#6-next-steps)
 - [7. Level 0 validation](#7-level-0-validation)
 - [8. Lessons reading library](#8-lessons-reading-library)
+- [9. Level 1 start](#9-level-1-start)
 
 ## 1. Goal and scope
 
@@ -164,3 +165,18 @@ three beginner lessons under `lessons/`:
 - `lesson-02-multi-cpp-linux.md`: multiple `.cpp` compilation/linking, headers,
   unresolved-symbol concepts, library targets, POSIX/Linux motivation, and
   Codespaces persistence.
+
+## 9. Level 1 start
+
+Started on 2027-01-02 after Level 0 build and test passed.
+
+- Added `src/file_log.hpp` as the Level 1 API-only starter; implementation
+  bodies are intentionally left for the student to write and review.
+- API: `append(std::string_view)` returns the next record number;
+  `read(std::uint64_t)` returns a message or `std::nullopt`.
+- Level 1 teaching format is `[u32 big-endian length][payload]`. Level 2 will
+  add CRC fields and reload/recovery behavior per the stable spec.
+- Added three lessons covering the API/task, binary layout/byte order, and
+  tests/CMake integration.
+- Next: student implements `append` first; review it before adding `read`, then
+  implement and run focused tests with ASan/UBSan.
